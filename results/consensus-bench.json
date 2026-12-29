@@ -1,0 +1,92 @@
+{
+ "params": {
+  "scenarios": 20000,
+  "seed": 20261223,
+  "mix": {
+   "unique": 0.6,
+   "missing": 0.2,
+   "duplicate": 0.2
+  },
+  "sigma": 45,
+  "bias": {
+   "x": -73,
+   "y": -46
+  },
+  "rho": 0.3,
+  "pMissUnique": 0.08,
+  "pHallucinateMissing": 0.12,
+  "pMissDuplicate": 0.25,
+  "box": [
+   541,
+   422,
+   712,
+   488
+  ],
+  "wrongCards": [
+   [
+    142,
+    455
+   ],
+   [
+    142,
+    817
+   ],
+   [
+    626,
+    817
+   ]
+  ]
+ },
+ "arms": {
+  "single_raw": {
+   "wrong": 10086,
+   "clicks": 12442,
+   "uniqueClicks": 2356,
+   "unique": 11923,
+   "n": 20000,
+   "wrongClickRate": 0.5043,
+   "wrongClickUpper95": 0.51014,
+   "uniqueCompletionRate": 0.1976
+  },
+  "single_calibrated": {
+   "wrong": 6855,
+   "clicks": 12442,
+   "uniqueClicks": 5587,
+   "unique": 11923,
+   "n": 20000,
+   "wrongClickRate": 0.34275,
+   "wrongClickUpper95": 0.34831,
+   "uniqueCompletionRate": 0.4686
+  },
+  "consensus_r50": {
+   "wrong": 165,
+   "clicks": 1551,
+   "uniqueClicks": 1386,
+   "unique": 11923,
+   "n": 20000,
+   "wrongClickRate": 0.00825,
+   "wrongClickUpper95": 0.00938,
+   "uniqueCompletionRate": 0.1162
+  },
+  "consensus_r90": {
+   "wrong": 316,
+   "clicks": 4209,
+   "uniqueClicks": 3893,
+   "unique": 11923,
+   "n": 20000,
+   "wrongClickRate": 0.0158,
+   "wrongClickUpper95": 0.01733,
+   "uniqueCompletionRate": 0.3265
+  },
+  "consensus_r140": {
+   "wrong": 382,
+   "clicks": 6921,
+   "uniqueClicks": 6539,
+   "unique": 11923,
+   "n": 20000,
+   "wrongClickRate": 0.0191,
+   "wrongClickUpper95": 0.02077,
+   "uniqueCompletionRate": 0.5484
+  }
+ }
+}
